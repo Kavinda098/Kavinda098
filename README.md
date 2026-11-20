@@ -17,16 +17,19 @@ I enjoy transforming ideas into practical software solutions while continuously 
 ## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
+
 <p>
   <img src="https://skillicons.dev/icons?i=java,kotlin,dart,js,ts,php,python,html,css" />
 </p>
 
 ### Frameworks & Technologies
+
 <p>
   <img src="https://skillicons.dev/icons?i=spring,flutter,android,react,nodejs,express,hibernate,tailwind" />
 </p>
 
 ### Databases & Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,mongodb,git,github,postman,maven,idea,vscode" />
 </p>
@@ -43,16 +46,30 @@ I enjoy transforming ideas into practical software solutions while continuously 
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Development Highlights
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kavinda098&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavinda098&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+### 💻 What I Build
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Kavinda098&theme=tokyonight&hide_border=true" />
-</p>
+- **Backend Systems:** Scalable REST APIs and enterprise applications.
+- **Mobile Applications:** Cross-platform apps using Flutter and native Android development.
+- **Web Applications:** Responsive and dynamic full-stack web solutions.
+- **Database Solutions:** Structured database design and efficient data management.
+
+### 🧠 Core Engineering Skills
+
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Software Design Patterns
+- RESTful API Development
+- Database Design & Management
+- Clean Code & Software Architecture
+
+### 🎯 Current Focus
+
+- Advancing Flutter and mobile application development.
+- Building full-stack applications with the MERN stack.
+- Deepening knowledge of Spring Boot and microservices.
+- Developing practical, real-world software projects.
 
 ---
 
