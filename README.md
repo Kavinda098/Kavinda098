@@ -58,7 +58,6 @@ I enjoy transforming ideas into practical software solutions while continuously 
 ### 🧠 Core Engineering Skills
 
 - Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
 - Software Design Patterns
 - RESTful API Development
 - Database Design & Management
